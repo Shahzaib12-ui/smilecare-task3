@@ -1,0 +1,8 @@
+ALERT new-ip-login: labuser from 127.0.0.3 at Dec 22 10:41:09
+ALERT brute-force: 127.0.0.2, 12 failures in total
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
