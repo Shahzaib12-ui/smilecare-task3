@@ -1,0 +1,402 @@
+Script started on 2026-12-25 10:31:41-08:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+goli-123@DESKTOP-BU81MV1:~/task4$ cd ~/task4 && script -a rehearsal.log
+Script started, output log file is 'rehearsal.log'.
+goli-123@DESKTOP-BU81MV1:~/task4$ bash ~/task3/simulate.sh
+Failed logins...
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+Successful logins...
+Suspicious web requests...
+Done
+goli-123@DESKTOP-BU81MV1:~/task4$ goli-123@DESKTOP-BU81MV1:~/task4$ sudo cat /var/log/auth.log > auth_copy.log; sudo cat /var/log/nginx/access.log > web_copy.log
+[sudo: authenticate] Password: ******      
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: *****     
+goli-123@DESKTOP-BU81MV1:~/task4$ python3 ~/task3/detect.py auth_copy.log web_copy.log
+ALERT new-ip-login: labuser from 127.0.0.3 at Dec 22 10:41:09
+ALERT brute-force: 127.0.0.2, 24 failures in total
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+goli-123@DESKTOP-BU81MV1:~/task4$ ps -o comm= $PPID
+script
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo -v
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo truncate -s 0 /var/log/auth.log /var/log/nginx/access.log
+goli-123@DESKTOP-BU81MV1:~/task4$ bash ~/task3/simulate.sh
+Failed logins...
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+Successful logins...
+Suspicious web requeScript started on 2026-12-25 10:31:54-08:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="120" LINES="30"]
+goli-123@DESKTOP-BU81MV1:~/task4$ bash ~/task3/simulate.sh
+Failed logins...
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+Successful logins...
+Suspicious web requests...
+Done
+goli-123@DESKTOP-BU81MV1:~/task4$ goli-123@DESKTOP-BU81MV1:~/task4$ sudo cat /var/log/auth.log > auth_copy.log; sudo cat /var/log/nginx/access.log > web_copy.log
+[sudo: authenticate] Password: ******      
+sudo: Authentication failed, try again.
+[sudo: authenticate] Password: *****     
+goli-123@DESKTOP-BU81MV1:~/task4$ python3 ~/task3/detect.py auth_copy.log web_copy.log
+ALERT new-ip-login: labuser from 127.0.0.3 at Dec 22 10:41:09
+ALERT brute-force: 127.0.0.2, 24 failures in total
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+goli-123@DESKTOP-BU81MV1:~/task4$ ps -o comm= $PPID
+script
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo -v
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo truncate -s 0 /var/log/auth.log /var/log/nginx/access.log
+goli-123@DESKTOP-BU81MV1:~/task4$ bash ~/task3/simulate.sh
+Failed logins...
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+admin@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+root@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+reception@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+labuser@127.0.0.1: Permission denied (publickey,password).
+Successful logins...
+Suspicious web requests...
+Done
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo cat /var/log/auth.log > auth_copy.log; sudo cat /var/log/nginx/access.log > web_costs...
+Done
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo cat /var/log/auth.log > auth_copy.log; sudo cat /var/log/nginx/access.log > web_copy.log
+goli-123@DESKTOP-BU81MV1:~/task4$ python3 ~/task3/detect.py auth_copy.log web_copy.log
+ALERT new-ip-login: labuser from 127.0.0.3 at Dec 25 10:37:30
+ALERT brute-force: 127.0.0.2, 12 failures in total
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep "Failed password" /var/log/auth.log | grep 127.0.0.2
+Dec 25 10:36:54 DESKTOP-BU81MV1 sshd-session[1063]: Failed password for invalid user admin from 127.0.0.2 port 43263 ssh2
+Dec 25 10:36:56 DESKTOP-BU81MV1 sshd-session[1067]: Failed password for invalid user admin from 127.0.0.2 port 52241 ssh2
+Dec 25 10:36:59 DESKTOP-BU81MV1 sshd-session[1071]: Failed password for invalid user admin from 127.0.0.2 port 39203 ssh2
+Dec 25 10:37:01 DESKTOP-BU81MV1 sshd-session[1075]: Failed password for root from 127.0.0.2 port 33065 ssh2
+Dec 25 10:37:04 DESKTOP-BU81MV1 sshd-session[1082]: Failed password for root from 127.0.0.2 port 38053 ssh2
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1087]: Failed password for root from 127.0.0.2 port 59271 ssh2
+Dec 25 10:37:11 DESKTOP-BU81MV1 sshd-session[1092]: Failed password for invalid user reception from 127.0.0.2 port 39535 ssh2
+Dec 25 10:37:15 DESKTOP-BU81MV1 sshd-session[1096]: Failed password for invalid user reception from 127.0.0.2 port 54007 ssh2
+Dec 25 10:37:18 DESKTOP-BU81MV1 sshd-session[1100]: Failed password for invalid user reception from 127.0.0.2 port 35399 ssh2
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Failed password for labuser from 127.0.0.2 port 57161 ssh2
+Dec 25 10:37:23 DESKTOP-BU81MV1 sshd-session[1109]: Failed password for labuser from 127.0.0.2 port 48215 ssh2
+Dec 25 10:37:27 DESKTOP-BU81MV1 sshd-session[1114]: Failed password for labuser from 127.0.0.2 port 41681 ssh2
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep "Accepted" /var/log/auth.log | grep 127.0.0.2
+goli-123@DESKTOP-BU81MV1:~/task4$ mkdir -p evidence; sudo grep 127.0.0.2 /var/log/auth.log > evidence/bruteforce.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sha256sum evidence/bruteforce.log
+1c67d41a6b03de0d78b9b3ab2e46612046ab9c82e51cb0bc4d5b3b173ee59b82  evidence/bruteforce.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -I INPUT -s 127.0.0.2 -j DROP
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ ssh -o ConnectTimeout=5 -b 127.0.0.2 labuser@127.0.0.1
+labuser@127.0.0.1's password: 
+Permission denied, please try again.
+labuser@127.0.0.1's password: 
+Permission denied, please try again.
+labuser@127.0.0.1's password: 
+labuser@127.0.0.1: Permission denied (publickey,password).
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): To clinic manager: 12 failed SSH logins from 127.0.0.2 against admin, root, reception, labupy.log
+goli-123@DESKTOP-BU81MV1:~/task4$ python3 ~/task3/detect.py auth_copy.log web_copy.log
+ALERT new-ip-login: labuser from 127.0.0.3 at Dec 25 10:37:30
+ALERT brute-force: 127.0.0.2, 12 failures in total
+ALERT suspicious-web: 127.0.0.2 GET /admin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /wp-login.php HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /.env HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /phpmyadmin HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?id=1%27%20OR%201=1-- HTTP/1.1
+ALERT suspicious-web: 127.0.0.2 GET /?file=../../etc/passwd HTTP/1.1
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep "Failed password" /var/log/auth.log | grep 127.0.0.2
+Dec 25 10:36:54 DESKTOP-BU81MV1 sshd-session[1063]: Failed password for invalid user admin from 127.0.0.2 port 43263 ssh2
+Dec 25 10:36:56 DESKTOP-BU81MV1 sshd-session[1067]: Failed password for invalid user admin from 127.0.0.2 port 52241 ssh2
+Dec 25 10:36:59 DESKTOP-BU81MV1 sshd-session[1071]: Failed password for invalid user admin from 127.0.0.2 port 39203 ssh2
+Dec 25 10:37:01 DESKTOP-BU81MV1 sshd-session[1075]: Failed password for root from 127.0.0.2 port 33065 ssh2
+Dec 25 10:37:04 DESKTOP-BU81MV1 sshd-session[1082]: Failed password for root from 127.0.0.2 port 38053 ssh2
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1087]: Failed password for root from 127.0.0.2 port 59271 ssh2
+Dec 25 10:37:11 DESKTOP-BU81MV1 sshd-session[1092]: Failed password for invalid user reception from 127.0.0.2 port 39535 ssh2
+Dec 25 10:37:15 DESKTOP-BU81MV1 sshd-session[1096]: Failed password for invalid user reception from 127.0.0.2 port 54007 ssh2
+Dec 25 10:37:18 DESKTOP-BU81MV1 sshd-session[1100]: Failed password for invalid user reception from 127.0.0.2 port 35399 ssh2
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Failed password for labuser from 127.0.0.2 port 57161 ssh2
+Dec 25 10:37:23 DESKTOP-BU81MV1 sshd-session[1109]: Failed password for labuser from 127.0.0.2 port 48215 ssh2
+Dec 25 10:37:27 DESKTOP-BU81MV1 sshd-session[1114]: Failed password for labuser from 127.0.0.2 port 41681 ssh2
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep "Accepted" /var/log/auth.log | grep 127.0.0.2
+goli-123@DESKTOP-BU81MV1:~/task4$ mkdir -p evidence; sudo grep 127.0.0.2 /var/log/auth.log > evidence/bruteforce.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sha256sum evidence/bruteforce.log
+1c67d41a6b03de0d78b9b3ab2e46612046ab9c82e51cb0bc4d5b3b173ee59b82  evidence/bruteforce.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -I INPUT -s 127.0.0.2 -j DROP
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ ssh -o ConnectTimeout=5 -b 127.0.0.2 labuser@127.0.0.1
+labuser@127.0.0.1's password: 
+Permission denied, please try again.
+labuser@127.0.0.1's password: 
+Permission denied, please try again.
+labuser@127.0.0.1's password: 
+labuser@127.0.0.1: Permission denied (publickey,password).
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): To clinic manager: 12 failed SSH logins from 127.0.0.2 against admin, root, reception, labuser. None succeeded. IP blocked." | tee evidence/notification.txt
+Fri Dec 25 10:40:52 PST 2026: To clinic manager: 12 failed SSH logins from 127.0.0.2 against admin, root, reception, labuser. None ser. None succeeded. IP blocked." | tee evidence/notification.txt
+Fri Dec 25 10:40:52 PST 2026: To clinic manager: 12 failed SSH logins from 127.0.0.2 against admin, root, reception, labuser. None succeeded. IP blocked.
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -D INPUT -s 127.0.0.2 -j DROP
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -L INPUT -n
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo apt install -y iptables
+Reading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                Solving dependencies... 0%Solving dependencies... 10%                            Installing:
+  iptables
+
+Installing dependencies:
+  libip4tc2  libip6tc2  libnetfilter-conntrack3  libnfnetlink0  libnftables1  libnftnl11  nftables
+
+Suggested packages:
+  firewalld
+
+Summary:
+  Upgrading: 0, Installing: 8, Removing: 0, Not Upgrading: 61
+  Download size: 1031 kB
+  Space needed: 4399 kB / 1024 GB available
+
+0% [Working]0% [Waiting for headers]                        Get:1 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip4tc2 amd64 1.8.11-2ubuntu3 [24.2 kB]
+0% [1 libip4tc2 2510 B/24.2 kB 10%]                                   4% [Working]            Get:2 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip6tc2 amd64 1.8.11-2ubuntu3 [24.4 kB]
+5% [2 libip6tc2 2510 B/24.4 kB 10%]                                   9% [Waiting for headers]                        Get:3 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnfnetlink0 amd64 1.0.2-3build1 [15.1 kB]
+9% [3 libnfnetlink0 174 B/15.1 kB 1%]                                     12% [Waiting for headers]                         Get:4 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnetfilter-conntrack3 amd64 1.1.1-1 [47.5 kB]
+12% [4 libnetfilter-conntrack3 206 B/47.5 kB 0%]16% [4 libnetfilter-conntrack3 40.8 kB/47.5 kB 86%]                                                   19% [Waiting for headers]                         Get:5 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftnl11 amd64 1.3.1-1 [72.3 kB]
+20% [5 libnftnl11 12.6 kB/72.3 kB 17%]                                      27% [Waiting for headers]                         Get:6 http://archive.ubuntu.com/ubuntu resolute/main amd64 iptables amd64 1.8.11-2ubuntu3 [381 kB]
+29% [6 iptables 29.4 kB/381 kB 8%]53% [6 iptables 344 kB/381 kB 90%]                                  59% [Waiting for headers]                         Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftables1 amd64 1.1.6-1 [390 kB]
+61% [7 libnftables1 23.2 kB/390 kB 6%]                                      92% [Waiting for headers]                         Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 nftables amd64 1.1.6-1 [76.2 kB]
+94% [8 nftables 25.7 kB/76.2 kB 34%]                                    100% [Working]              Fetched 1031 kB in 3s (360 kB/s)
+
+78Selecting previously unselected package libip4tc2:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Readingsucceeded. IP blocked.
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -D INPUT -s 127.0.0.2 -j DROP
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -L INPUT -n
+sudo: 'iptables': command not found
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo apt install -y iptables
+Reading package lists... 0%Reading package lists... 100%                              Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%                                Reading state information... 0%Reading state information... 0%                                Solving dependencies... 0%Solving dependencies... 10%                            Installing:
+  iptables
+
+Installing dependencies:
+  libip4tc2  libip6tc2  libnetfilter-conntrack3  libnfnetlink0  libnftables1  libnftnl11  nftables
+
+Suggested packages:
+  firewalld
+
+Summary:
+  Upgrading: 0, Installing: 8, Removing: 0, Not Upgrading: 61
+  Download size: 1031 kB
+  Space needed: 4399 kB / 1024 GB available
+
+0% [Working]0% [Waiting for headers]                        Get:1 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip4tc2 amd64 1.8.11-2ubuntu3 [24.2 kB]
+0% [1 libip4tc2 2510 B/24.2 kB 10%]                                   4% [Working]            Get:2 http://archive.ubuntu.com/ubuntu resolute/main amd64 libip6tc2 amd64 1.8.11-2ubuntu3 [24.4 kB]
+5% [2 libip6tc2 2510 B/24.4 kB 10%]                                   9% [Waiting for headers]                        Get:3 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnfnetlink0 amd64 1.0.2-3build1 [15.1 kB]
+9% [3 libnfnetlink0 174 B/15.1 kB 1%]                                     12% [Waiting for headers]                         Get:4 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnetfilter-conntrack3 amd64 1.1.1-1 [47.5 kB]
+12% [4 libnetfilter-conntrack3 206 B/47.5 kB 0%]16% [4 libnetfilter-conntrack3 40.8 kB/47.5 kB 86%]                                                   19% [Waiting for headers]                         Get:5 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftnl11 amd64 1.3.1-1 [72.3 kB]
+20% [5 libnftnl11 12.6 kB/72.3 kB 17%]                                      27% [Waiting for headers]                         Get:6 http://archive.ubuntu.com/ubuntu resolute/main amd64 iptables amd64 1.8.11-2ubuntu3 [381 kB]
+29% [6 iptables 29.4 kB/381 kB 8%]53% [6 iptables 344 kB/381 kB 90%]                                  59% [Waiting for headers]                         Get:7 http://archive.ubuntu.com/ubuntu resolute/main amd64 libnftables1 amd64 1.1.6-1 [390 kB]
+61% [7 libnftables1 23.2 kB/390 kB 6%]                                      92% [Waiting for headers]                         Get:8 http://archive.ubuntu.com/ubuntu resolute/main amd64 nftables amd64 1.1.6-1 [76.2 kB]
+94% [8 nftables 25.7 kB/76.2 kB 34%]                                    100% [Working]              Fetched 1031 kB in 3s (360 kB/s)
+
+78Selecting previously unselected package libip4tc2:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Readin database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 39186 files and directories currently installed.)
+Preparing to unpack .../0-libip4tc2_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [  0%] [                                                                                                                                                  ] 87Progress: [  3%] [████▍                                                                                                                                             ] 8Unpacking libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [  6%] [████████▊                                                                                                                                         ] 8Selecting previously unselected package libip6tc2:amd64.
+Preparing to unpack .../1-libip6tc2_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [  9%] [█████████████▎                                                                                                                                    ] 8Unpacking libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 12%] [█████████████████▋                                                                                                                                ] 8Selecting previously unselected package libnfnetlink0:amd64.
+Preparing to unpack .../2-libnfnetlink0_1.0.2-3build1_amd64.deb ...
+7Progress: [ 15%] [██████████████████████                                                                                                                            ] 8Unpacking libnfnetlink0:amd64 (1.0.2-3build1) ...
+7Progress: [ 18%] [██████████████████████████▌                                                                                                                       ] 8Selecting previously unselected package libnetfilter-conntrack3:amd64.
+Preparing to unpack .../3-libnetfilter-conntrack3_1.1.1-1_amd64.deb ...
+7Progress: [ 21%] [██████████████████████████████▉                                                                                                                   ] 8Unpacking libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7Progress: [ 24%] [███████████████████████████████████▍                                                                                                              ] 8Selecting previously unselected package libnftnl11:amd64.
+Preparing to unpack .../4-libnftnl11_1.3.1-1_amd64.deb ...
+7Progress: [ 27%] [███████████████████████████████████████▊                                                                                                          ] 8Unpacking libnftnl11:amd64 (1.3.1-1) ...
+7Progress: [ 30%] [████████████████████████████████████████████▏                                                                                                     ] 8Selecting previously unselected package iptables.
+Preparing to unpack .../5-iptables_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [ 33%] [██████████████████████████████████████████████g database ... 100%(Reading database ... 39186 files and directories currently installed.)
+Preparing to unpack .../0-libip4tc2_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [  0%] [                                                                                                                                                  ] 87Progress: [  3%] [████▍                                                                                                                                             ] 8Unpacking libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [  6%] [████████▊                                                                                                                                         ] 8Selecting previously unselected package libip6tc2:amd64.
+Preparing to unpack .../1-libip6tc2_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [  9%] [█████████████▎                                                                                                                                    ] 8Unpacking libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 12%] [█████████████████▋                                                                                                                                ] 8Selecting previously unselected package libnfnetlink0:amd64.
+Preparing to unpack .../2-libnfnetlink0_1.0.2-3build1_amd64.deb ...
+7Progress: [ 15%] [██████████████████████                                                                                                                            ] 8Unpacking libnfnetlink0:amd64 (1.0.2-3build1) ...
+7Progress: [ 18%] [██████████████████████████▌                                                                                                                       ] 8Selecting previously unselected package libnetfilter-conntrack3:amd64.
+Preparing to unpack .../3-libnetfilter-conntrack3_1.1.1-1_amd64.deb ...
+7Progress: [ 21%] [██████████████████████████████▉                                                                                                                   ] 8Unpacking libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7Progress: [ 24%] [███████████████████████████████████▍                                                                                                              ] 8Selecting previously unselected package libnftnl11:amd64.
+Preparing to unpack .../4-libnftnl11_1.3.1-1_amd64.deb ...
+7Progress: [ 27%] [███████████████████████████████████████▊                                                                                                          ] 8Unpacking libnftnl11:amd64 (1.3.1-1) ...
+7Progress: [ 30%] [████████████████████████████████████████████▏                                                                                                     ] 8Selecting previously unselected package iptables.
+Preparing to unpack .../5-iptables_1.8.11-2ubuntu3_amd64.deb ...
+7Progress: [ 33%] [████████████████████████████████████████████████▋                                                                                                 ] 8Unpacking iptables (1.8.11-2ubuntu3) ...
+7Progress: [ 36%] [█████████████████████████████████████████████████████                                                                                             ] 8Selecting previously unselected package libnftables1:amd64.
+Preparing to unpack .../6-libnftables1_1.1.6-1_amd64.deb ...
+7Progress: [ 39%] [█████████████████████████████████████████████████████████▌                                                                                        ] 8Unpacking libnftables1:amd64 (1.1.6-1) ...
+7Progress: [ 42%] [█████████████████████████████████████████████████████████████▉                                                                                    ] 8Selecting previously unselected package nftables.
+Preparing to unpack .../7-nftables_1.1.6-1_amd64.deb ...
+7Progress: [ 45%] [██████████████████████████████████████████████████████████████████▎                                                                               ] 8Unpacking nftables (1.1.6-1) ...
+7Progress: [ 48%] [██████████████████████████████████████████████████████████████████████▊                                                                           ] 8Setting up libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 52%] [███████████████████████████████████████████████████████████████████████████▏                                                                      ] 87Progress: [ 55%] [███████████████████████████████████████████████████████████████████████████████▋                                                                  ] 8Setting up libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 58%] [████████████████████████████████████████████████████████████████████████████████████                                                              ] 87Progress: [ 61%] [████████████████████████████████████████████████████████████████████████████████████████▍                                                         ] 8Setting up libnftnl11:amd64 (1.3.1-1) ...
+7Progress: [ 64%] [████████████████████████████████████████████████████████████████████████████████████████████▉                                                     ] 87Progress: [ 67%] [███████████████████████████████████████████████████████████████████████�██▋                                                                                                 ] 8Unpacking iptables (1.8.11-2ubuntu3) ...
+7Progress: [ 36%] [█████████████████████████████████████████████████████                                                                                             ] 8Selecting previously unselected package libnftables1:amd64.
+Preparing to unpack .../6-libnftables1_1.1.6-1_amd64.deb ...
+7Progress: [ 39%] [█████████████████████████████████████████████████████████▌                                                                                        ] 8Unpacking libnftables1:amd64 (1.1.6-1) ...
+7Progress: [ 42%] [█████████████████████████████████████████████████████████████▉                                                                                    ] 8Selecting previously unselected package nftables.
+Preparing to unpack .../7-nftables_1.1.6-1_amd64.deb ...
+7Progress: [ 45%] [██████████████████████████████████████████████████████████████████▎                                                                               ] 8Unpacking nftables (1.1.6-1) ...
+7Progress: [ 48%] [██████████████████████████████████████████████████████████████████████▊                                                                           ] 8Setting up libip4tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 52%] [███████████████████████████████████████████████████████████████████████████▏                                                                      ] 87Progress: [ 55%] [███████████████████████████████████████████████████████████████████████████████▋                                                                  ] 8Setting up libip6tc2:amd64 (1.8.11-2ubuntu3) ...
+7Progress: [ 58%] [████████████████████████████████████████████████████████████████████████████████████                                                              ] 87Progress: [ 61%] [████████████████████████████████████████████████████████████████████████████████████████▍                                                         ] 8Setting up libnftnl11:amd64 (1.3.1-1) ...
+7Progress: [ 64%] [████████████████████████████████████████████████████████████████████████████████████████████▉                                                     ] 87Progress: [ 67%] [████████████████████████████▎                                                ] 8Setting up libnfnetlink0:amd64 (1.0.2-3build1) ...
+7Progress: [ 70%] [█████████████████████████████████████████████████████████████████████████████████████████████████████▊                                            ] 87Progress: [ 73%] [██████████████████████████████████████████████████████████████████████████████████████████████████████████▏                                       ] 8Setting up libnftables1:amd64 (1.1.6-1) ...
+7Progress: [ 76%] [██████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                   ] 87Progress: [ 79%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████                               ] 8Setting up nftables (1.1.6-1) ...
+7Progress: [ 82%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▍                          ] 87Progress: [ 85%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▉                      ] 8Setting up libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7Progress: [ 88%] [████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▎                 ] 87Progress: [ 91%] [████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▋             ] 8Setting up iptables (1.8.11-2ubuntu3) ...
+7Progress: [ 94%] [████████████████████████████████████████████████████████████████████████████�██████████████████████████████████████████████████████████████████████████████████████████████▎                                                ] 8Setting up libnfnetlink0:amd64 (1.0.2-3build1) ...
+7Progress: [ 70%] [█████████████████████████████████████████████████████████████████████████████████████████████████████▊                                            ] 87Progress: [ 73%] [██████████████████████████████████████████████████████████████████████████████████████████████████████████▏                                       ] 8Setting up libnftables1:amd64 (1.1.6-1) ...
+7Progress: [ 76%] [██████████████████████████████████████████████████████████████████████████████████████████████████████████████▌                                   ] 87Progress: [ 79%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████                               ] 8Setting up nftables (1.1.6-1) ...
+7Progress: [ 82%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▍                          ] 87Progress: [ 85%] [███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▉                      ] 8Setting up libnetfilter-conntrack3:amd64 (1.1.1-1) ...
+7Progress: [ 88%] [████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▎                 ] 87Progress: [ 91%] [████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▋             ] 8Setting up iptables (1.8.11-2ubuntu3) ...
+7Progress: [ 94%] [█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▏        ] 8update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-legacy to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/iptables-nft to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-nft to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/arptables-nft to provide /usr/sbin/arptables (arptables) in auto mode
+update-alternatives: using /usr/sbin/ebtables-nft to provide /usr/sbin/ebtables (ebtables) in auto mode
+7Progress: [ 97%] [█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌    ] 8Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+
+78goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -I INPUT -s 127.0.0.2 -j DROP
+goli-123@DESKTOP-BU81MV1:~/task4$ ssh -o ConnectTimeout=5 -b 127.0.0.2 labuser@127.0.0.1
+ssh: connect to host 127.0.0.1 port 22: Connection timed out
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): CORRECTION: the first block failed because iptables was not installed. IP 127.0.0.2 is now blocked and tested." | tee -a evidence/notification.txt
+Fri Dec 25 10:42:42 PST 2026: CORRECTION: the first block failed because iptables was not installed. IP 127.0.0.2 is now blocked and tested.
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -D INPUT -s 127.0.0.2 -j DROP
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -L INPUT -n
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+goli-123@DESKTOP-BU81MV1:~/task4$ sed -i '/^Never block/a Before you start: run `sudo iptables -L -n`. If the command is not found, run `sudo apt install -y iptables`.' RUNBOOK.md
+goli-123@DESKTOP-BU81MV1:~/task4$ ^Vsudo grep "Accepted" /var/log/auth.log | grep labuser
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1119]: Accepted password for labuser from 127.0.0.1 port 37291 ssh2
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1200]: Accepted password for labuser from 127.0.0.3 port 39217 ssh2
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep labuser /var/log/auth.log > evidence/newip.log; sha256sum evidence/newip.log
+6c55ce722b6eac8ba5e50b4b12dfb78609094944a16cfa089fcacb69d0f694b1  evidence/newip.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo usermod -L -e 1 labuser
+goli-123@DESKTOP-BU81MV1:~/��████████████████████████████████████████████████████████████▏        ] 8update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-legacy to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/iptables-nft to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-nft to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/arptables-nft to provide /usr/sbin/arptables (arptables) in auto mode
+update-alternatives: using /usr/sbin/ebtables-nft to provide /usr/sbin/ebtables (ebtables) in auto mode
+7Progress: [ 97%] [█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████▌    ] 8Processing triggers for man-db (2.13.1-1build1) ...
+Processing triggers for libc-bin (2.43-2ubuntu2.8) ...
+
+78goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -I INPUT -s 127.0.0.2 -j DROP
+goli-123@DESKTOP-BU81MV1:~/task4$ ssh -o ConnectTimeout=5 -b 127.0.0.2 labuser@127.0.0.1
+ssh: connect to host 127.0.0.1 port 22: Connection timed out
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): CORRECTION: the first block failed because iptables was not installed. IP 127.0.0.2 is now blocked and tested." | tee -a evidence/notification.txt
+Fri Dec 25 10:42:42 PST 2026: CORRECTION: the first block failed because iptables was not installed. IP 127.0.0.2 is now blocked and tested.
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -D INPUT -s 127.0.0.2 -j DROP
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo iptables -L INPUT -n
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+goli-123@DESKTOP-BU81MV1:~/task4$ sed -i '/^Never block/a Before you start: run `sudo iptables -L -n`. If the command is not found, run `sudo apt install -y iptables`.' RUNBOOK.md
+goli-123@DESKTOP-BU81MV1:~/task4$ ^Vsudo grep "Accepted" /var/log/auth.log | grep labuser
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1119]: Accepted password for labuser from 127.0.0.1 port 37291 ssh2
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1200]: Accepted password for labuser from 127.0.0.3 port 39217 ssh2
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo grep labuser /var/log/auth.log > evidence/newip.log; sha256sum evidence/newip.log
+6c55ce722b6eac8ba5e50b4b12dfb78609094944a16cfa089fcacb69d0f694b1  evidence/newip.log
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo usermod -L -e 1 labuser
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo pkill -KILL -u labuser
+goli-123@DESKTOP-BU81MV1:~/task4$ sshpass -p LabPass123 ssh -b 127.0.0.3 labuser@127.0.0.1 whoami
+Permission denied, please try again.
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): To clinic manager and account owner: labuser logged in from new IP 127.0.0.3. Account locked." | tee -a evidence/notification.txt
+Fri Dec 25 10:45:24 PST 2026: To clinic manager and account owner: labuser logged in from new IP 127.0.0.3. Account locked.
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo passwd labuser
+New password: 
+Retype new password: 
+Sorry, passwords do not match.
+passwd: Authentication token manipulation error
+passwd: password unchanged
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo usermod -U -e "" labuser
+goli-123@DESKTOP-BU81MV1:~/task4$ exit
+exit
+
+Script done on 2026-12-25 10:46:22-08:00 [COMMAND_EXIT_CODE="0"]
+Script started on 2026-12-25 10:46:52-08:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="168" LINES="44"]
+goli-123@DESKTOP-BU81MV1:~/task4$ sudo passwd labuser
+[sudo: authenticate] Password: *****     
+New password: 
+Retype new password: 
+passwd: password updated successfully
+goli-123@DESKTOP-BU81MV1:~/task4$ sshpass -p LabPass123 ssh labuser@127.0.0.1 whoami
+Permission denied, please try again.
+goli-123@DESKTOP-BU81MV1:~/task4$ ssh labuser@127.0.0.1 whoami
+labuser@127.0.0.1's password: 
+labuser
+goli-123@DESKTOP-BU81MV1:~/task4$ echo "$(date): Recovery note: first password change failed (mismatch) and the account was unlocked with the old password. Password now changed and tested." | tee -a evidence/notification.txt
+Fri Dec 25 10:47:59 PST 2026: Recovery note: first password change failed (mismatch) and the account was unlocked with the old password. Password now changed and tested.
+goli-123@DESKTOP-BU81MV1:~/task4$ sed -i '/^5. Recover: `sudo passwd/a \   Unlock only after you see "password updated successfully". Then check that the old password fails.' RUNBOOK.md
+goli-123@DESKTOP-BU81MV1:~/task4$ exit
+exit
+
+Script done on 2026-12-25 10:48:14-08:00 [COMMAND_EXIT_CODE="0"]

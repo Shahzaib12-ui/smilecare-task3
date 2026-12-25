@@ -1,0 +1,4 @@
+Fri Dec 25 10:40:52 PST 2026: To clinic manager: 12 failed SSH logins from 127.0.0.2 against admin, root, reception, labuser. None succeeded. IP blocked.
+Fri Dec 25 10:42:42 PST 2026: CORRECTION: the first block failed because iptables was not installed. IP 127.0.0.2 is now blocked and tested.
+Fri Dec 25 10:45:24 PST 2026: To clinic manager and account owner: labuser logged in from new IP 127.0.0.3. Account locked.
+Fri Dec 25 10:47:59 PST 2026: Recovery note: first password change failed (mismatch) and the account was unlocked with the old password. Password now changed and tested.

@@ -1,0 +1,35 @@
+Dec 25 10:37:19 DESKTOP-BU81MV1 unix_chkpwd[1106]: password check failed for user (labuser)
+Dec 25 10:37:19 DESKTOP-BU81MV1 sshd-session[1104]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Failed password for labuser from 127.0.0.2 port 57161 ssh2
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Connection closed by authenticating user labuser 127.0.0.2 port 57161 [preauth]
+Dec 25 10:37:21 DESKTOP-BU81MV1 unix_chkpwd[1111]: password check failed for user (labuser)
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1109]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:23 DESKTOP-BU81MV1 sshd-session[1109]: Failed password for labuser from 127.0.0.2 port 48215 ssh2
+Dec 25 10:37:25 DESKTOP-BU81MV1 sshd-session[1109]: Connection closed by authenticating user labuser 127.0.0.2 port 48215 [preauth]
+Dec 25 10:37:25 DESKTOP-BU81MV1 unix_chkpwd[1116]: password check failed for user (labuser)
+Dec 25 10:37:25 DESKTOP-BU81MV1 sshd-session[1114]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:27 DESKTOP-BU81MV1 sshd-session[1114]: Failed password for labuser from 127.0.0.2 port 41681 ssh2
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1114]: Connection closed by authenticating user labuser 127.0.0.2 port 41681 [preauth]
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1119]: Accepted password for labuser from 127.0.0.1 port 37291 ssh2
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1119]: pam_unix(sshd:session): session opened for user labuser(uid=1001) by labuser(uid=0)
+Dec 25 10:37:29 DESKTOP-BU81MV1 systemd-logind[160]: New session 'c6' of user 'labuser' with class 'user' and type 'tty'.
+Dec 25 10:37:29 DESKTOP-BU81MV1 (systemd): pam_unix(systemd-user:session): session opened for user labuser(uid=1001) by labuser(uid=0)
+Dec 25 10:37:29 DESKTOP-BU81MV1 systemd-logind[160]: New session 'c7' of user 'labuser' with class 'manager' and type 'unspecified'.
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1195]: Disconnected from user labuser 127.0.0.1 port 37291
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1119]: pam_unix(sshd:session): session closed for user labuser
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1200]: Accepted password for labuser from 127.0.0.3 port 39217 ssh2
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1200]: pam_unix(sshd:session): session opened for user labuser(uid=1001) by labuser(uid=0)
+Dec 25 10:37:30 DESKTOP-BU81MV1 systemd-logind[160]: New session 'c8' of user 'labuser' with class 'user' and type 'tty'.
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1229]: Disconnected from user labuser 127.0.0.3 port 39217
+Dec 25 10:37:30 DESKTOP-BU81MV1 sshd-session[1200]: pam_unix(sshd:session): session closed for user labuser
+Dec 25 10:37:40 DESKTOP-BU81MV1 (sd-pam): pam_unix(systemd-user:session): session closed for user labuser
+Dec 25 10:39:54 DESKTOP-BU81MV1 unix_chkpwd[1295]: password check failed for user (labuser)
+Dec 25 10:39:54 DESKTOP-BU81MV1 sshd-session[1293]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:39:56 DESKTOP-BU81MV1 sshd-session[1293]: Failed password for labuser from 127.0.0.2 port 50271 ssh2
+Dec 25 10:40:04 DESKTOP-BU81MV1 unix_chkpwd[1298]: password check failed for user (labuser)
+Dec 25 10:40:07 DESKTOP-BU81MV1 sshd-session[1293]: Failed password for labuser from 127.0.0.2 port 50271 ssh2
+Dec 25 10:40:33 DESKTOP-BU81MV1 unix_chkpwd[1299]: password check failed for user (labuser)
+Dec 25 10:40:35 DESKTOP-BU81MV1 sshd-session[1293]: Failed password for labuser from 127.0.0.2 port 50271 ssh2
+Dec 25 10:40:37 DESKTOP-BU81MV1 sshd-session[1293]: Connection closed by authenticating user labuser 127.0.0.2 port 50271 [preauth]
+Dec 25 10:40:37 DESKTOP-BU81MV1 sshd-session[1293]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:44:33 DESKTOP-BU81MV1 sudo: goli-123 : TTY=/dev/pts/3 ; PWD=/home/goli-123/task4 ; USER=root ; COMMAND=/usr/bin/grep labuser /var/log/auth.log

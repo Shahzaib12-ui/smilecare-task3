@@ -1,0 +1,43 @@
+Dec 25 10:36:52 DESKTOP-BU81MV1 sshd-session[1063]: Invalid user admin from 127.0.0.2 port 43263
+Dec 25 10:36:52 DESKTOP-BU81MV1 sshd-session[1063]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:36:54 DESKTOP-BU81MV1 sshd-session[1063]: Failed password for invalid user admin from 127.0.0.2 port 43263 ssh2
+Dec 25 10:36:54 DESKTOP-BU81MV1 sshd-session[1063]: Connection closed by invalid user admin 127.0.0.2 port 43263 [preauth]
+Dec 25 10:36:55 DESKTOP-BU81MV1 sshd-session[1067]: Invalid user admin from 127.0.0.2 port 52241
+Dec 25 10:36:55 DESKTOP-BU81MV1 sshd-session[1067]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:36:56 DESKTOP-BU81MV1 sshd-session[1067]: Failed password for invalid user admin from 127.0.0.2 port 52241 ssh2
+Dec 25 10:36:57 DESKTOP-BU81MV1 sshd-session[1067]: Connection closed by invalid user admin 127.0.0.2 port 52241 [preauth]
+Dec 25 10:36:57 DESKTOP-BU81MV1 sshd-session[1071]: Invalid user admin from 127.0.0.2 port 39203
+Dec 25 10:36:57 DESKTOP-BU81MV1 sshd-session[1071]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:36:59 DESKTOP-BU81MV1 sshd-session[1071]: Failed password for invalid user admin from 127.0.0.2 port 39203 ssh2
+Dec 25 10:36:59 DESKTOP-BU81MV1 sshd-session[1071]: Connection closed by invalid user admin 127.0.0.2 port 39203 [preauth]
+Dec 25 10:36:59 DESKTOP-BU81MV1 sshd-session[1075]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=root
+Dec 25 10:37:01 DESKTOP-BU81MV1 sshd-session[1075]: Failed password for root from 127.0.0.2 port 33065 ssh2
+Dec 25 10:37:01 DESKTOP-BU81MV1 sshd-session[1075]: Connection closed by authenticating user root 127.0.0.2 port 33065 [preauth]
+Dec 25 10:37:01 DESKTOP-BU81MV1 sshd-session[1082]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=root
+Dec 25 10:37:04 DESKTOP-BU81MV1 sshd-session[1082]: Failed password for root from 127.0.0.2 port 38053 ssh2
+Dec 25 10:37:06 DESKTOP-BU81MV1 sshd-session[1082]: Connection closed by authenticating user root 127.0.0.2 port 38053 [preauth]
+Dec 25 10:37:06 DESKTOP-BU81MV1 sshd-session[1087]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=root
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1087]: Failed password for root from 127.0.0.2 port 59271 ssh2
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1087]: Connection closed by authenticating user root 127.0.0.2 port 59271 [preauth]
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1092]: Invalid user reception from 127.0.0.2 port 39535
+Dec 25 10:37:08 DESKTOP-BU81MV1 sshd-session[1092]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:37:11 DESKTOP-BU81MV1 sshd-session[1092]: Failed password for invalid user reception from 127.0.0.2 port 39535 ssh2
+Dec 25 10:37:12 DESKTOP-BU81MV1 sshd-session[1092]: Connection closed by invalid user reception 127.0.0.2 port 39535 [preauth]
+Dec 25 10:37:12 DESKTOP-BU81MV1 sshd-session[1096]: Invalid user reception from 127.0.0.2 port 54007
+Dec 25 10:37:12 DESKTOP-BU81MV1 sshd-session[1096]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:37:15 DESKTOP-BU81MV1 sshd-session[1096]: Failed password for invalid user reception from 127.0.0.2 port 54007 ssh2
+Dec 25 10:37:16 DESKTOP-BU81MV1 sshd-session[1096]: Connection closed by invalid user reception 127.0.0.2 port 54007 [preauth]
+Dec 25 10:37:16 DESKTOP-BU81MV1 sshd-session[1100]: Invalid user reception from 127.0.0.2 port 35399
+Dec 25 10:37:16 DESKTOP-BU81MV1 sshd-session[1100]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2 
+Dec 25 10:37:18 DESKTOP-BU81MV1 sshd-session[1100]: Failed password for invalid user reception from 127.0.0.2 port 35399 ssh2
+Dec 25 10:37:19 DESKTOP-BU81MV1 sshd-session[1100]: Connection closed by invalid user reception 127.0.0.2 port 35399 [preauth]
+Dec 25 10:37:19 DESKTOP-BU81MV1 sshd-session[1104]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Failed password for labuser from 127.0.0.2 port 57161 ssh2
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1104]: Connection closed by authenticating user labuser 127.0.0.2 port 57161 [preauth]
+Dec 25 10:37:21 DESKTOP-BU81MV1 sshd-session[1109]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:23 DESKTOP-BU81MV1 sshd-session[1109]: Failed password for labuser from 127.0.0.2 port 48215 ssh2
+Dec 25 10:37:25 DESKTOP-BU81MV1 sshd-session[1109]: Connection closed by authenticating user labuser 127.0.0.2 port 48215 [preauth]
+Dec 25 10:37:25 DESKTOP-BU81MV1 sshd-session[1114]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.2  user=labuser
+Dec 25 10:37:27 DESKTOP-BU81MV1 sshd-session[1114]: Failed password for labuser from 127.0.0.2 port 41681 ssh2
+Dec 25 10:37:29 DESKTOP-BU81MV1 sshd-session[1114]: Connection closed by authenticating user labuser 127.0.0.2 port 41681 [preauth]
+Dec 25 10:38:56 DESKTOP-BU81MV1 sudo: goli-123 : TTY=/dev/pts/3 ; PWD=/home/goli-123/task4 ; USER=root ; COMMAND=/usr/bin/grep 127.0.0.2 /var/log/auth.log

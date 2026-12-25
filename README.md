@@ -44,3 +44,8 @@ I attacked my own lab to check that the detection rules work on real logs, not o
     Dec 22 10:40:37 DESKTOP-BU81MV1 sshd-session[1975]: Failed password for invalid user admin from 127.0.0.2 port 47375 ssh2
     Dec 22 10:41:07 DESKTOP-BU81MV1 sshd-session[2021]: Accepted password for labuser from 127.0.0.1 port 50657 ssh2
     Dec 22 10:41:09 DESKTOP-BU81MV1 sshd-session[2102]: Accepted password for labuser from 127.0.0.3 port 50571 ssh2
+
+## Task 4
+- [Runbook](task4/RUNBOOK.md)
+- [Rehearsal log](task4/rehearsal_log.txt)
+- [Notes on hard steps](task4/README.md)
